@@ -1,0 +1,23 @@
+import express from "express";
+
+cinst router = express();
+const port = 3000;
+
+router.get (("/"), (req, res) => {
+    res.sed("farguncio")
+});
+
+router listen ((port), () => {
+console.log ("exemplo de naish ${port}")
+});
+
+[#########################################################################################################################]
+
+function remover (contato, id) { 
+    const index = contato.findIndex(contato => contato.id === id)
+
+if (indice !== -1) {
+    contato.splice(index, 1)
+}
+}
+export default remover
